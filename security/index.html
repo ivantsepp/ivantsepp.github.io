@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang=en>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="google-site-verification" content="UiM1khOi-7bYxFeIAX3OwH-1zo9_sN2Z01ME_sVXdTU" />
+    <title>Ivan Tse - Security Research</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+
+    <!-- exo font -->
+    <link href='https://fonts.googleapis.com/css?family=Exo+2:800,300' rel='stylesheet' type='text/css'>
+
+    <!-- syntax highlighting CSS -->
+    <link rel="stylesheet" href="/css/syntax.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/main.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/responsive-nav.css">
+    
+    <link rel="canonical" href="http://www.tseivan.com/security/" />
+    
+
+  </head>
+    <body>
+      <nav class="nav-collapse">
+  <ul>
+    <li><a class=""href="/">Home</a></li>
+
+    
+    
+      
+        
+      
+    
+      
+        
+          <li><a class="" href="/about/">About Me</a></li>
+        
+      
+    
+      
+    
+      
+        
+      
+    
+      
+        
+          <li><a class="" href="/projects/">Projects</a></li>
+        
+      
+    
+      
+        
+          <li><a class="active" href="/security/">Security Research</a></li>
+        
+      
+    
+      
+    
+      
+    
+      
+    
+
+  </ul>
+</nav>
+
+      <div class="container">
+
+        <header>
+  <h1 class="title"><a href="/">Ivan<strong>Tse</strong></a></h1>
+  <p class="tagline">My journey to better programming and beautiful code</p>
+</header>
+
+        <div class="page">
+  <h1 class="page-title">Security Research</h1>
+  <p>Here are some of the security advisories I have reported in open-source software</p>
+
+
+
+
+  
+  
+
+  
+  
+  <ul class="security-findings">
+    
+    <li>
+      <article>
+        <h3>Gitea</h3>
+        <p class="security-title">Cross-repository attachment deletion through release edits</p>
+        <p class="security-identifiers"><a href="https://www.cve.org/CVERecord?id=CVE-2026-123065">CVE-2026-123065</a> <span aria-hidden="true">·</span> <a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-4p89-xcq8-xfhm">GHSA-4p89-xcq8-xfhm</a> <span aria-hidden="true">·</span> <a href="https://blog.gitea.com/release-of-28.4.0/">Release notes</a></p>
+        <p class="security-summary">A user who could edit a release could delete attachment files elsewhere on the instance by supplying crafted identifiers.</p>
+      </article>
+    </li>
+    
+    <li>
+      <article>
+        <h3>Gitea</h3>
+        <p class="security-title">Account takeover through OAuth2 auto-linking</p>
+        <p class="security-identifiers"><a href="https://www.cve.org/CVERecord?id=CVE-2026-120263">CVE-2026-120263</a> <span aria-hidden="true">·</span> <a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-8p3x-w464-4g6v">GHSA-8p3x-w464-4g6v</a> <span aria-hidden="true">·</span> <a href="https://blog.gitea.com/release-of-28.3.0/">Release notes</a></p>
+        <p class="security-summary">With automatic account linking enabled, a form value could link an external identity to another user&#39;s account.</p>
+      </article>
+    </li>
+    
+    <li>
+      <article>
+        <h3>Tracecat</h3>
+        <p class="security-title">SAML authentication bypass through XML signature wrapping</p>
+        <p class="security-identifiers"><a href="https://github.com/TracecatHQ/tracecat/security/advisories/GHSA-9r3g-rq48-gm5p">GHSA-9r3g-rq48-gm5p</a> <span aria-hidden="true">·</span> <a href="https://github.com/TracecatHQ/tracecat/pull/3706">Fix</a></p>
+        <p class="security-summary">Login identity came from unvalidated XML instead of the validated SAML assertion, allowing user impersonation.</p>
+      </article>
+    </li>
+    
+  </ul>
+  
+
+  
+  
+  <ul class="security-findings">
+    
+    <li>
+      <article>
+        <h3>maddy</h3>
+        <p class="security-title">DMARC relaxed-alignment bypass via public suffix lookup</p>
+        <p class="security-identifiers"><a href="https://github.com/foxcpp/maddy/security/advisories/GHSA-qh5c-2mrx-4ppj">GHSA-qh5c-2mrx-4ppj</a></p>
+        <p class="security-summary">Case-sensitive Public Suffix List lookups could cause DMARC relaxed alignment to accept an unrelated domain.</p>
+      </article>
+    </li>
+    
+    <li>
+      <article>
+        <h3>OpenIDC / mod_auth_openidc</h3>
+        <p class="security-title">Command execution through provider-supplied passphrase metadata</p>
+        <p class="security-identifiers"><a href="https://github.com/OpenIDC/mod_auth_openidc/security/advisories/GHSA-j3g4-73w8-p842">GHSA-j3g4-73w8-p842</a></p>
+        <p class="security-summary">Provider metadata could drive an exec passphrase command on the server.</p>
+      </article>
+    </li>
+    
+    <li>
+      <article>
+        <h3>PrivateBin</h3>
+        <p class="security-title">Incomplete sanitization fix when profiles are enabled</p>
+        <p class="security-identifiers"><a href="https://github.com/PrivateBin/PrivateBin/security/advisories/GHSA-c4gc-8mcm-hh65">GHSA-c4gc-8mcm-hh65</a> <span aria-hidden="true">·</span> <a href="https://github.com/PrivateBin/PrivateBin/pull/2091">Fix</a></p>
+        <p class="security-summary">Profile mode discarded a sanitization allowlist, leaving a prior user-interface spoofing fix ineffective.</p>
+      </article>
+    </li>
+    
+    <li>
+      <article>
+        <h3>Sinatra / rack-protection</h3>
+        <p class="security-title">Dot-prefixed permitted hosts allow unrelated hostnames</p>
+        <p class="security-identifiers"><a href="https://github.com/sinatra/sinatra/security/advisories/GHSA-r29j-38x9-qr26">GHSA-r29j-38x9-qr26</a></p>
+        <p class="security-summary">Host authorization could accept an unrelated hostname that ended with a dot-prefixed permitted host.</p>
+      </article>
+    </li>
+    
+    <li>
+      <article>
+        <h3>Soft Serve</h3>
+        <p class="security-title">Private repository names disclosed across Git transports</p>
+        <p class="security-identifiers"><a href="https://github.com/charmbracelet/soft-serve/security/advisories/GHSA-gv74-crjm-8535">GHSA-gv74-crjm-8535</a></p>
+        <p class="security-summary">Unauthorized callers could distinguish private repository names through git://, SSH, the TUI, and HTTP bearer tokens.</p>
+      </article>
+    </li>
+    
+    <li>
+      <article>
+        <h3>Symfony</h3>
+        <p class="security-title">Private-range proxy shortcut trusts remotely reachable clients</p>
+        <p class="security-identifiers"><a href="https://www.cve.org/CVERecord?id=CVE-2026-121619">CVE-2026-121619</a> <span aria-hidden="true">·</span> <a href="https://github.com/symfony/symfony/security/advisories/GHSA-xg2q-4rrq-657q">GHSA-xg2q-4rrq-657q</a> <span aria-hidden="true">·</span> <a href="https://symfony.com/blog/ghsa-xg2q-4rrq-657q-the-private-ranges-trusted-proxies-shortcut-trusts-ipv4-mapped-6to4-teredo-and-nat64-clients">Vendor announcement</a></p>
+        <p class="security-summary">Some IPv6 client addresses were treated as trusted proxies, allowing spoofed forwarded headers.</p>
+      </article>
+    </li>
+    
+    <li>
+      <article>
+        <h3>Symfony</h3>
+        <p class="security-title">HEAD requests bypass GET-only access rules and firewalls</p>
+        <p class="security-identifiers"><a href="https://www.cve.org/CVERecord?id=CVE-2026-118514">CVE-2026-118514</a> <span aria-hidden="true">·</span> <a href="https://github.com/symfony/symfony/security/advisories/GHSA-jrf8-gvm4-7cgh">GHSA-jrf8-gvm4-7cgh</a> <span aria-hidden="true">·</span> <a href="https://symfony.com/blog/cve-2026-118514-head-requests-bypass-the-methods-option-of-access-control-and-firewalls-incomplete-fix-for-cve-2026-45075">Vendor announcement</a></p>
+        <p class="security-summary">HEAD requests could reach controllers without GET-only access rules or firewalls applying.</p>
+      </article>
+    </li>
+    
+    <li>
+      <article>
+        <h3>Twig</h3>
+        <p class="security-title">Sandbox bypass through a dynamic embed parent expression</p>
+        <p class="security-identifiers"><a href="https://www.cve.org/CVERecord?id=CVE-2026-133767">CVE-2026-133767</a> <span aria-hidden="true">·</span> <a href="https://github.com/twigphp/Twig/security/advisories/GHSA-fmp9-6wxr-cfmq">GHSA-fmp9-6wxr-cfmq</a> <span aria-hidden="true">·</span> <a href="https://symfony.com/blog/cve-2026-133767-sandbox-allow-list-and-tostring-bypass-via-a-dynamic-embed-parent-expression">Vendor announcement</a></p>
+        <p class="security-summary">A dynamic embed parent expression could bypass sandbox checks on functions, filters, tests, and string conversions.</p>
+      </article>
+    </li>
+    
+    <li>
+      <article>
+        <h3>Vite</h3>
+        <p class="security-title">Websites could read responses from the development server</p>
+        <p class="security-identifiers"><a href="https://www.cve.org/CVERecord?id=CVE-2025-24010">CVE-2025-24010</a> <span aria-hidden="true">·</span> <a href="https://github.com/vitejs/vite/security/advisories/GHSA-vg6x-rcgg-rjx6">GHSA-vg6x-rcgg-rjx6</a></p>
+        <p class="security-summary">A malicious website could send requests to a Vite development server and read responses because of permissive cross-origin and host checks.</p>
+      </article>
+    </li>
+    
+  </ul>
+  
+
+  
+  
+
+
+</div>
+
+
+        <footer>
+  This site is powered by <a href="http://jekyllrb.com">Jekyll</a> and hosted by <a href="http://pages.github.com/">GitHub Pages</a>. You can view the source <a href="https://github.com/ivantsepp/ivantsepp.github.io">here</a>.
+</footer>
+
+      </div>
+    
+<script src="/javascript/responsive-nav.min.js"></script>
+<script>
+  var nav = responsiveNav(".nav-collapse", {
+    label: "",
+    insert: "after"
+  });
+</script>
+<script src="/javascript/anchor.js"></script>
+
+    </body>
+</html>

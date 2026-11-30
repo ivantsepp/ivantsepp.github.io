@@ -161,6 +161,12 @@ a:hover   { color: #aaa; }
   text-decoration: none;
 }
 
+.posts li .post-date {
+  display: block;
+  font-size: .75rem;
+  color: #91AA9D;
+}
+
 .posts li span.description {
   display: inline-block;
   font-size: .75rem;
@@ -172,6 +178,44 @@ a:hover   { color: #aaa; }
   display: inline;
   color: black;
   text-decoration: underline;
+}
+
+.security-findings {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.security-findings li {
+  border-top: 1px solid #D1DBBD;
+  padding: 1rem 0;
+}
+
+.security-findings li:last-child {
+  border-bottom: 1px solid #D1DBBD;
+}
+
+.security-findings h3 {
+  margin: 0 0 .2rem;
+  font-size: 1.25rem;
+  color: #193441;
+}
+
+.security-identifiers {
+  font-size: .8rem;
+}
+
+.security-title {
+  margin-bottom: .3rem;
+  font-weight: 600;
+}
+
+.security-identifiers {
+  overflow-wrap: anywhere;
+  margin-bottom: .5rem;
+}
+
+.security-summary {
+  margin-bottom: 0;
 }
 
 .post-title, .page-title {
