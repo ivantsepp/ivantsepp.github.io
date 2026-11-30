@@ -33,3 +33,15 @@
 - name: scss-beautifier
   link: https://github.com/paperlesspost/scss-beautifier
   description: Automatically beautify your SCSS
+
+- name: Double Click Dictionary Look-up
+  link: https://wordpress.org/plugins/double-click-dictionary-look-up/
+  description: >-
+    A WordPress plugin that shows a clickable tip when readers double-click a word,
+    opening its dictionary definition. [Archived project page](https://web.archive.org/web/20120226084258/http://code.tseivan.com/dbl-click-dictionary-look-up).
+
+- name: Multiple Approvals
+  link: https://wordpress.org/plugins/multiple-approvals/
+  description: >-
+    A WordPress plugin that requires multiple editor or administrator approvals
+    before a pending post is published. [Archived project page](https://web.archive.org/web/20120226085707/http://code.tseivan.com/multiple-approvals).
