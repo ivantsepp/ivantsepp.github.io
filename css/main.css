@@ -161,6 +161,12 @@ a:hover   { color: #aaa; }
   text-decoration: none;
 }
 
+.posts li .post-date {
+  display: block;
+  font-size: .75rem;
+  color: #91AA9D;
+}
+
 .posts li span.description {
   display: inline-block;
   font-size: .75rem;

@@ -7,6 +7,7 @@ title: Home
   {% for post in site.posts %}
     {% unless post.other_blog %}
     <li>
+      <time class="post-date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %d, %Y" }}</time>
       <a href="{{ post.url }}.html">{{ post.title }}</a>
       {% if post.description %}<span class="description">{{ post.description }}</span>{% endif %}
     </li>
