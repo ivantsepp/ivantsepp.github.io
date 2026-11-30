@@ -1,3 +1,23 @@
+- name: SSH Slides
+  link: https://github.com/ivantsepp/ssh-slides
+  description: Host terminal-based presentations over SSH so viewers can follow along in their own terminals. Try it out at `ssh -t slides.tseivan.com join demo`
+
+- name: CT Checker
+  link: https://github.com/ivantsepp/ct-checker
+  description: Verify Certificate Transparency signatures and Merkle inclusion proofs from a certificate. [Try it out!](https://tseivan.com/ct-checker/)
+
+- name: IOC Defanger
+  link: https://github.com/ivantsepp/defang_extension
+  description: A Chrome and Firefox extension for defanging and refanging URLs, domains, IP addresses, and email addresses. [Chrome Web Store](https://chromewebstore.google.com/detail/ioc-defanger/gccadjhikjmnaingeepbfenifpgcogec)
+
+- name: DNS over SMTP
+  link: https://github.com/ivantsepp/dns-over-smtp
+  description: An experimental way to send DNS questions by email and receive answers in delivery-failure notifications.
+
+- name: CoreDNS Rebind
+  link: https://github.com/ivantsepp/coredns-rebind
+  description: A CoreDNS plugin that switches DNS responses between IP addresses to test DNS rebinding behavior.
+
 - name: Hr
   link: https://github.com/ivantsepp/hr
   description: An &lt;hr /> tag for your terminal
