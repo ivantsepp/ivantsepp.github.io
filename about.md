@@ -21,10 +21,10 @@ Thanks for visiting my website and if you'd like, please leave some [feedback] o
 ---
 
 ## Site Statistics
-**Total Commits:** {{site.git.total_commits}}
-**Total Additions:** {{site.git.total_additions}}
-**Total Subtractions:** {{site.git.total_subtractions}}
-**Last Modified:** {{site.git.last_commit.commit_date | date_to_string}}
+**Total Commits:** {{site.git.total_commits}}<br>
+**Total Additions:** {{site.git.total_additions}}<br>
+**Total Subtractions:** {{site.git.total_subtractions}}<br>
+**Last Modified:** {{site.git.last_commit.commit_date | date_to_string}}<br>
 **Last Commit Message:** {{site.git.last_commit.message}}
 
 [Etsy]: https://etsy.com
