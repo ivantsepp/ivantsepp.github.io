@@ -1,0 +1,122 @@
+- project: Twig
+  severity: medium
+  title: Sandbox bypass through a dynamic embed parent expression
+  published: '2026-11-24'
+  ghsa: GHSA-fmp9-6wxr-cfmq
+  cve: CVE-2026-133767
+  summary: A dynamic embed parent expression could bypass sandbox checks on functions, filters, tests, and string conversions.
+  advisory_url: https://github.com/twigphp/Twig/security/advisories/GHSA-fmp9-6wxr-cfmq
+  links:
+    - label: Vendor announcement
+      url: https://symfony.com/blog/cve-2026-133767-sandbox-allow-list-and-tostring-bypass-via-a-dynamic-embed-parent-expression
+
+- project: Sinatra / rack-protection
+  severity: medium
+  title: Dot-prefixed permitted hosts allow unrelated hostnames
+  published: '2026-11-17'
+  ghsa: GHSA-r29j-38x9-qr26
+  summary: Host authorization could accept an unrelated hostname that ended with a dot-prefixed permitted host.
+  advisory_url: https://github.com/sinatra/sinatra/security/advisories/GHSA-r29j-38x9-qr26
+
+- project: Gitea
+  title: Cross-repository attachment deletion through release edits
+  severity: high
+  published: '2026-11-15'
+  ghsa: GHSA-4p89-xcq8-xfhm
+  cve: CVE-2026-123065
+  summary: A user who could edit a release could delete attachment files elsewhere on the instance by supplying crafted identifiers.
+  advisory_url: https://github.com/go-gitea/gitea/security/advisories/GHSA-4p89-xcq8-xfhm
+  links:
+    - label: Release notes
+      url: https://blog.gitea.com/release-of-28.4.0/
+
+- project: maddy
+  severity: medium
+  title: DMARC relaxed-alignment bypass via public suffix lookup
+  published: '2026-11-05'
+  ghsa: GHSA-qh5c-2mrx-4ppj
+  summary: Case-sensitive Public Suffix List lookups could cause DMARC relaxed alignment to accept an unrelated domain.
+  advisory_url: https://github.com/foxcpp/maddy/security/advisories/GHSA-qh5c-2mrx-4ppj
+
+- project: Symfony
+  title: HEAD requests bypass GET-only access rules and firewalls
+  severity: medium
+  published: '2026-11-04'
+  ghsa: GHSA-jrf8-gvm4-7cgh
+  cve: CVE-2026-118514
+  summary: HEAD requests could reach controllers without GET-only access rules or firewalls applying.
+  advisory_url: https://github.com/symfony/symfony/security/advisories/GHSA-jrf8-gvm4-7cgh
+  links:
+    - label: Vendor announcement
+      url: https://symfony.com/blog/cve-2026-118514-head-requests-bypass-the-methods-option-of-access-control-and-firewalls-incomplete-fix-for-cve-2026-45075
+
+- project: Symfony
+  title: Private-range proxy shortcut trusts remotely reachable clients
+  severity: medium
+  published: '2026-11-04'
+  ghsa: GHSA-xg2q-4rrq-657q
+  cve: CVE-2026-121619
+  summary: Some IPv6 client addresses were treated as trusted proxies, allowing spoofed forwarded headers.
+  advisory_url: https://github.com/symfony/symfony/security/advisories/GHSA-xg2q-4rrq-657q
+  links:
+    - label: Vendor announcement
+      url: https://symfony.com/blog/ghsa-xg2q-4rrq-657q-the-private-ranges-trusted-proxies-shortcut-trusts-ipv4-mapped-6to4-teredo-and-nat64-clients
+
+- project: OpenIDC / mod_auth_openidc
+  severity: medium
+  title: Command execution through provider-supplied passphrase metadata
+  published: '2026-11-01'
+  ghsa: GHSA-j3g4-73w8-p842
+  summary: Provider metadata could drive an exec passphrase command on the server.
+  advisory_url: https://github.com/OpenIDC/mod_auth_openidc/security/advisories/GHSA-j3g4-73w8-p842
+
+- project: Gitea
+  title: Account takeover through OAuth2 auto-linking
+  severity: high
+  published: '2026-11-01'
+  ghsa: GHSA-8p3x-w464-4g6v
+  cve: CVE-2026-120263
+  summary: With automatic account linking enabled, a form value could link an external identity to another user's account.
+  advisory_url: https://github.com/go-gitea/gitea/security/advisories/GHSA-8p3x-w464-4g6v
+  links:
+    - label: Release notes
+      url: https://blog.gitea.com/release-of-28.3.0/
+
+- project: PrivateBin
+  severity: medium
+  title: Incomplete sanitization fix when profiles are enabled
+  published: '2026-10-29'
+  ghsa: GHSA-c4gc-8mcm-hh65
+  summary: Profile mode discarded a sanitization allowlist, leaving a prior user-interface spoofing fix ineffective.
+  advisory_url: https://github.com/PrivateBin/PrivateBin/security/advisories/GHSA-c4gc-8mcm-hh65
+  links:
+    - label: Fix
+      url: https://github.com/PrivateBin/PrivateBin/pull/2091
+
+- project: Soft Serve
+  severity: medium
+  title: Private repository names disclosed across Git transports
+  published: '2026-10-23'
+  ghsa: GHSA-gv74-crjm-8535
+  summary: Unauthorized callers could distinguish private repository names through git://, SSH, the TUI, and HTTP bearer tokens.
+  advisory_url: https://github.com/charmbracelet/soft-serve/security/advisories/GHSA-gv74-crjm-8535
+
+- project: Tracecat
+  severity: high
+  title: SAML authentication bypass through XML signature wrapping
+  published: '2026-10-20'
+  ghsa: GHSA-9r3g-rq48-gm5p
+  summary: Login identity came from unvalidated XML instead of the validated SAML assertion, allowing user impersonation.
+  advisory_url: https://github.com/TracecatHQ/tracecat/security/advisories/GHSA-9r3g-rq48-gm5p
+  links:
+    - label: Fix
+      url: https://github.com/TracecatHQ/tracecat/pull/3706
+
+- project: Vite
+  severity: medium
+  title: Websites could read responses from the development server
+  published: '2025-01-20'
+  ghsa: GHSA-vg6x-rcgg-rjx6
+  cve: CVE-2025-24010
+  summary: A malicious website could send requests to a Vite development server and read responses because of permissive cross-origin and host checks.
+  advisory_url: https://github.com/vitejs/vite/security/advisories/GHSA-vg6x-rcgg-rjx6

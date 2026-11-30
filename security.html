@@ -1,0 +1,27 @@
+---
+layout: page
+title: Security Research
+permalink: /security/
+---
+
+<p>Here are some of the security advisories I have reported in open-source software</p>
+
+{% assign advisories = site.data.security_advisories | sort_natural: "project" %}
+{% assign severity_levels = "critical,high,medium,low" | split: "," %}
+{% for severity in severity_levels %}
+  {% assign matching_advisories = advisories | where: "severity", severity %}
+  {% if matching_advisories.size > 0 %}
+  <ul class="security-findings">
+    {% for advisory in matching_advisories %}
+    <li>
+      <article>
+        <h3>{{ advisory.project | escape }}</h3>
+        <p class="security-title">{{ advisory.title | escape }}</p>
+        <p class="security-identifiers">{% if advisory.cve %}<a href="https://www.cve.org/CVERecord?id={{ advisory.cve | url_encode | escape }}">{{ advisory.cve | escape }}</a> <span aria-hidden="true">·</span> {% endif %}<a href="{{ advisory.advisory_url | escape }}">{{ advisory.ghsa | escape }}</a>{% for link in advisory.links %} <span aria-hidden="true">·</span> <a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endfor %}</p>
+        <p class="security-summary">{{ advisory.summary | escape }}</p>
+      </article>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+{% endfor %}
