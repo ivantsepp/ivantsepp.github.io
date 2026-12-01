@@ -90,7 +90,7 @@
   summary: Profile mode discarded a sanitization allowlist, leaving a prior user-interface spoofing fix ineffective.
   advisory_url: https://github.com/PrivateBin/PrivateBin/security/advisories/GHSA-c4gc-8mcm-hh65
   links:
-    - label: Fix
+    - label: 'PR #2091'
       url: https://github.com/PrivateBin/PrivateBin/pull/2091
 
 - project: Soft Serve
@@ -109,7 +109,7 @@
   summary: Login identity came from unvalidated XML instead of the validated SAML assertion, allowing user impersonation.
   advisory_url: https://github.com/TracecatHQ/tracecat/security/advisories/GHSA-9r3g-rq48-gm5p
   links:
-    - label: Fix
+    - label: 'PR #3706'
       url: https://github.com/TracecatHQ/tracecat/pull/3706
 
 - project: Vite

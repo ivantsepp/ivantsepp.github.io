@@ -1,0 +1,23 @@
+- project: Whoops
+  title: Unescaped values in error pages
+  summary: The fix escapes exception codes and URLs before inserting them into HTML error pages.
+  link_label: Fix commit
+  url: https://github.com/filp/whoops/commit/baec851ad6ae00db8bd0fdd30d208afc1b71c56e
+
+- project: cbor-php
+  title: Deeply nested CBOR input could crash a process
+  summary: Decoding nested data could build an object graph whose destruction exhausted the stack; the fix enforces a nesting limit.
+  link_label: 'PR #143'
+  url: https://github.com/Spomky-Labs/cbor-php/pull/143
+
+- project: JWT Framework
+  title: Empty payload confused detached signature verification
+  summary: The verifier could ignore caller-provided detached content and still return success for a token with an empty payload member.
+  link_label: 'PR #752'
+  url: https://github.com/web-token/jwt-framework/pull/752
+
+- project: Composer
+  title: SVN passwords appeared in verbose debug output
+  summary: Array-form SVN commands bypassed password redaction in debug logs; the fix redacts those arguments before printing.
+  link_label: 'PR #13171'
+  url: https://github.com/composer/composer/pull/13171

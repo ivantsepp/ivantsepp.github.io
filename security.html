@@ -25,3 +25,22 @@ permalink: /security/
   </ul>
   {% endif %}
 {% endfor %}
+
+<br />
+
+<h2>Other reported issues</h2>
+<p>These reports led to public fixes without a published CVE or advisory.</p>
+
+{% assign fixes = site.data.security_fixes | sort_natural: "project" %}
+<ul class="security-findings">
+  {% for fix in fixes %}
+  <li>
+    <article>
+      <h3>{{ fix.project | escape }}</h3>
+      <p class="security-title">{{ fix.title | escape }}</p>
+      <p class="security-identifiers"><a href="{{ fix.url | escape }}">{{ fix.link_label | escape }}</a></p>
+      <p class="security-summary">{{ fix.summary | escape }}</p>
+    </article>
+  </li>
+  {% endfor %}
+</ul>
