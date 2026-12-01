@@ -111,7 +111,7 @@
       <article>
         <h3>Tracecat</h3>
         <p class="security-title">SAML authentication bypass through XML signature wrapping</p>
-        <p class="security-identifiers"><a href="https://github.com/TracecatHQ/tracecat/security/advisories/GHSA-9r3g-rq48-gm5p">GHSA-9r3g-rq48-gm5p</a> <span aria-hidden="true">·</span> <a href="https://github.com/TracecatHQ/tracecat/pull/3706">Fix</a></p>
+        <p class="security-identifiers"><a href="https://github.com/TracecatHQ/tracecat/security/advisories/GHSA-9r3g-rq48-gm5p">GHSA-9r3g-rq48-gm5p</a> <span aria-hidden="true">·</span> <a href="https://github.com/TracecatHQ/tracecat/pull/3706">PR #3706</a></p>
         <p class="security-summary">Login identity came from unvalidated XML instead of the validated SAML assertion, allowing user impersonation.</p>
       </article>
     </li>
@@ -145,7 +145,7 @@
       <article>
         <h3>PrivateBin</h3>
         <p class="security-title">Incomplete sanitization fix when profiles are enabled</p>
-        <p class="security-identifiers"><a href="https://github.com/PrivateBin/PrivateBin/security/advisories/GHSA-c4gc-8mcm-hh65">GHSA-c4gc-8mcm-hh65</a> <span aria-hidden="true">·</span> <a href="https://github.com/PrivateBin/PrivateBin/pull/2091">Fix</a></p>
+        <p class="security-identifiers"><a href="https://github.com/PrivateBin/PrivateBin/security/advisories/GHSA-c4gc-8mcm-hh65">GHSA-c4gc-8mcm-hh65</a> <span aria-hidden="true">·</span> <a href="https://github.com/PrivateBin/PrivateBin/pull/2091">PR #2091</a></p>
         <p class="security-summary">Profile mode discarded a sanitization allowlist, leaving a prior user-interface spoofing fix ineffective.</p>
       </article>
     </li>
@@ -210,6 +210,52 @@
   
   
 
+
+<br />
+
+<h2>Other reported issues</h2>
+<p>These reports led to public fixes without a published CVE or advisory.</p>
+
+
+<ul class="security-findings">
+  
+  <li>
+    <article>
+      <h3>cbor-php</h3>
+      <p class="security-title">Deeply nested CBOR input could crash a process</p>
+      <p class="security-identifiers"><a href="https://github.com/Spomky-Labs/cbor-php/pull/143">PR #143</a></p>
+      <p class="security-summary">Decoding nested data could build an object graph whose destruction exhausted the stack; the fix enforces a nesting limit.</p>
+    </article>
+  </li>
+  
+  <li>
+    <article>
+      <h3>Composer</h3>
+      <p class="security-title">SVN passwords appeared in verbose debug output</p>
+      <p class="security-identifiers"><a href="https://github.com/composer/composer/pull/13171">PR #13171</a></p>
+      <p class="security-summary">Array-form SVN commands bypassed password redaction in debug logs; the fix redacts those arguments before printing.</p>
+    </article>
+  </li>
+  
+  <li>
+    <article>
+      <h3>JWT Framework</h3>
+      <p class="security-title">Empty payload confused detached signature verification</p>
+      <p class="security-identifiers"><a href="https://github.com/web-token/jwt-framework/pull/752">PR #752</a></p>
+      <p class="security-summary">The verifier could ignore caller-provided detached content and still return success for a token with an empty payload member.</p>
+    </article>
+  </li>
+  
+  <li>
+    <article>
+      <h3>Whoops</h3>
+      <p class="security-title">Unescaped values in error pages</p>
+      <p class="security-identifiers"><a href="https://github.com/filp/whoops/commit/baec851ad6ae00db8bd0fdd30d208afc1b71c56e">Fix commit</a></p>
+      <p class="security-summary">The fix escapes exception codes and URLs before inserting them into HTML error pages.</p>
+    </article>
+  </li>
+  
+</ul>
 
 </div>
 

@@ -190,8 +190,8 @@ a:hover   { color: #aaa; }
   padding: 1rem 0;
 }
 
-.security-findings li:last-child {
-  border-bottom: 1px solid #D1DBBD;
+.security-findings li:first-child {
+  border-top: 0px;
 }
 
 .security-findings h3 {
