@@ -1,3 +1,11 @@
+- project: Mastodon
+  severity: low
+  title: Open redirect for logged-out visitors via /deck//<domain>/<path>.json
+  published: '2026-12-14'
+  ghsa: GHSA-38fc-4fgh-83hr
+  summary: A doubled slash in a legacy /deck path could redirect logged-out visitors to an external URL ending in .json.
+  advisory_url: https://github.com/mastodon/mastodon/security/advisories/GHSA-38fc-4fgh-83hr
+
 - project: Twig
   severity: medium
   title: Sandbox bypass through a dynamic embed parent expression
