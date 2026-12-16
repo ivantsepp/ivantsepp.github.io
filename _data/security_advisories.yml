@@ -1,3 +1,11 @@
+- project: Opengist
+  severity: high
+  title: XSS via notebook gist and data attributes
+  published: '2026-12-16'
+  ghsa: GHSA-72x9-42q6-qv57
+  summary: A crafted notebook gist could retain executable data-script attributes after sanitization, allowing XSS when a viewer navigates within the app.
+  advisory_url: https://github.com/thomiceli/opengist/security/advisories/GHSA-72x9-42q6-qv57
+
 - project: Mastodon
   severity: low
   title: Open redirect for logged-out visitors via /deck//<domain>/<path>.json
