@@ -92,6 +92,15 @@
     <li>
       <article>
         <h3>Gitea</h3>
+        <p class="security-title">Account takeover through OAuth2 auto-linking</p>
+        <p class="security-identifiers"><a href="https://www.cve.org/CVERecord?id=CVE-2026-120263">CVE-2026-120263</a> <span aria-hidden="true">·</span> <a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-8p3x-w464-4g6v">GHSA-8p3x-w464-4g6v</a> <span aria-hidden="true">·</span> <a href="https://blog.gitea.com/release-of-28.3.0/">Release notes</a></p>
+        <p class="security-summary">With automatic account linking enabled, a form value could link an external identity to another user&#39;s account.</p>
+      </article>
+    </li>
+    
+    <li>
+      <article>
+        <h3>Gitea</h3>
         <p class="security-title">Cross-repository attachment deletion through release edits</p>
         <p class="security-identifiers"><a href="https://www.cve.org/CVERecord?id=CVE-2026-123065">CVE-2026-123065</a> <span aria-hidden="true">·</span> <a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-4p89-xcq8-xfhm">GHSA-4p89-xcq8-xfhm</a> <span aria-hidden="true">·</span> <a href="https://blog.gitea.com/release-of-28.4.0/">Release notes</a></p>
         <p class="security-summary">A user who could edit a release could delete attachment files elsewhere on the instance by supplying crafted identifiers.</p>
@@ -100,10 +109,10 @@
     
     <li>
       <article>
-        <h3>Gitea</h3>
-        <p class="security-title">Account takeover through OAuth2 auto-linking</p>
-        <p class="security-identifiers"><a href="https://www.cve.org/CVERecord?id=CVE-2026-120263">CVE-2026-120263</a> <span aria-hidden="true">·</span> <a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-8p3x-w464-4g6v">GHSA-8p3x-w464-4g6v</a> <span aria-hidden="true">·</span> <a href="https://blog.gitea.com/release-of-28.3.0/">Release notes</a></p>
-        <p class="security-summary">With automatic account linking enabled, a form value could link an external identity to another user&#39;s account.</p>
+        <h3>Opengist</h3>
+        <p class="security-title">XSS via notebook gist and data attributes</p>
+        <p class="security-identifiers"><a href="https://github.com/thomiceli/opengist/security/advisories/GHSA-72x9-42q6-qv57">GHSA-72x9-42q6-qv57</a></p>
+        <p class="security-summary">A crafted notebook gist could retain executable data-script attributes after sanitization, allowing XSS when a viewer navigates within the app.</p>
       </article>
     </li>
     
