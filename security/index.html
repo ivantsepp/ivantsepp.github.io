@@ -118,6 +118,15 @@
     
     <li>
       <article>
+        <h3>Smarty</h3>
+        <p class="security-title">PHP code injection via $smarty.const[...] index</p>
+        <p class="security-identifiers"><a href="https://github.com/smarty-php/smarty/security/advisories/GHSA-9cmp-frq8-fff8">GHSA-9cmp-frq8-fff8</a></p>
+        <p class="security-summary">A crafted constant index in a template could inject arbitrary PHP into the compiled template.</p>
+      </article>
+    </li>
+    
+    <li>
+      <article>
         <h3>Tracecat</h3>
         <p class="security-title">SAML authentication bypass through XML signature wrapping</p>
         <p class="security-identifiers"><a href="https://github.com/TracecatHQ/tracecat/security/advisories/GHSA-9r3g-rq48-gm5p">GHSA-9r3g-rq48-gm5p</a> <span aria-hidden="true">·</span> <a href="https://github.com/TracecatHQ/tracecat/pull/3706">PR #3706</a></p>
@@ -180,18 +189,18 @@
     <li>
       <article>
         <h3>Symfony</h3>
-        <p class="security-title">Private-range proxy shortcut trusts remotely reachable clients</p>
-        <p class="security-identifiers"><a href="https://www.cve.org/CVERecord?id=CVE-2026-121619">CVE-2026-121619</a> <span aria-hidden="true">·</span> <a href="https://github.com/symfony/symfony/security/advisories/GHSA-xg2q-4rrq-657q">GHSA-xg2q-4rrq-657q</a> <span aria-hidden="true">·</span> <a href="https://symfony.com/blog/ghsa-xg2q-4rrq-657q-the-private-ranges-trusted-proxies-shortcut-trusts-ipv4-mapped-6to4-teredo-and-nat64-clients">Vendor announcement</a></p>
-        <p class="security-summary">Some IPv6 client addresses were treated as trusted proxies, allowing spoofed forwarded headers.</p>
+        <p class="security-title">HEAD requests bypass GET-only access rules and firewalls</p>
+        <p class="security-identifiers"><a href="https://www.cve.org/CVERecord?id=CVE-2026-118514">CVE-2026-118514</a> <span aria-hidden="true">·</span> <a href="https://github.com/symfony/symfony/security/advisories/GHSA-jrf8-gvm4-7cgh">GHSA-jrf8-gvm4-7cgh</a> <span aria-hidden="true">·</span> <a href="https://symfony.com/blog/cve-2026-118514-head-requests-bypass-the-methods-option-of-access-control-and-firewalls-incomplete-fix-for-cve-2026-45075">Vendor announcement</a></p>
+        <p class="security-summary">HEAD requests could reach controllers without GET-only access rules or firewalls applying.</p>
       </article>
     </li>
     
     <li>
       <article>
         <h3>Symfony</h3>
-        <p class="security-title">HEAD requests bypass GET-only access rules and firewalls</p>
-        <p class="security-identifiers"><a href="https://www.cve.org/CVERecord?id=CVE-2026-118514">CVE-2026-118514</a> <span aria-hidden="true">·</span> <a href="https://github.com/symfony/symfony/security/advisories/GHSA-jrf8-gvm4-7cgh">GHSA-jrf8-gvm4-7cgh</a> <span aria-hidden="true">·</span> <a href="https://symfony.com/blog/cve-2026-118514-head-requests-bypass-the-methods-option-of-access-control-and-firewalls-incomplete-fix-for-cve-2026-45075">Vendor announcement</a></p>
-        <p class="security-summary">HEAD requests could reach controllers without GET-only access rules or firewalls applying.</p>
+        <p class="security-title">Private-range proxy shortcut trusts remotely reachable clients</p>
+        <p class="security-identifiers"><a href="https://www.cve.org/CVERecord?id=CVE-2026-121619">CVE-2026-121619</a> <span aria-hidden="true">·</span> <a href="https://github.com/symfony/symfony/security/advisories/GHSA-xg2q-4rrq-657q">GHSA-xg2q-4rrq-657q</a> <span aria-hidden="true">·</span> <a href="https://symfony.com/blog/ghsa-xg2q-4rrq-657q-the-private-ranges-trusted-proxies-shortcut-trusts-ipv4-mapped-6to4-teredo-and-nat64-clients">Vendor announcement</a></p>
+        <p class="security-summary">Some IPv6 client addresses were treated as trusted proxies, allowing spoofed forwarded headers.</p>
       </article>
     </li>
     
